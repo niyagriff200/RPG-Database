@@ -47,6 +47,5 @@ namespace RPG_Database
             mainMenu.Show();
             this.Close();
         }
-
     }
 }
